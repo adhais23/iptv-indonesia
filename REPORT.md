@@ -1,0 +1,90 @@
+# Laporan generator IPTV Indonesia
+
+- Channel mentah: 218 (indoiptv + iptv-org ID)
+- Dibuang filter resmi/FTA: 31
+- Setelah dedup: 148
+- Hidup setelah validasi HLS: **102** (mati: 46)
+- Per grup: Nasional 10, Berita 8, Olahraga 1, Religi & Edukasi 12, TVRI Daerah 30, Daerah & Lokal 41
+
+## Dibuang (terkunci/bukan FTA)
+
+- Biznet Adventure (1080p) — pay-tv/bukan FTA
+- Biznet Kids (1080p) — pay-tv/bukan FTA
+- Biznet Lifestyle (1080p) — pay-tv/bukan FTA
+- GTV HD (1080p) — saluran terkunci, sumber bukan domain resmi (202.150.172.59)
+- Indosiar HD (1080p) — saluran terkunci, sumber bukan domain resmi (202.150.172.59)
+- MDTV (1080p) — saluran terkunci, sumber bukan domain resmi (wahyu1ptv.pages.dev)
+- RCTI HD (1080p) — saluran terkunci, sumber bukan domain resmi (202.150.172.59)
+- VTV HD (1080p) — saluran terkunci, sumber bukan domain resmi (202.150.172.59)
+- ANTV (720p) — saluran terkunci, sumber bukan domain resmi (103.58.160.157:8278)
+- Galaxy Premium (720p) — pay-tv/bukan FTA
+- Music Information Channel (720p) — pay-tv/bukan FTA
+- My Kidz (720p) — pay-tv/bukan FTA
+- tvOne HD (720p) — saluran terkunci, sumber bukan domain resmi (op-group1-densxvisionhd-1.dens.tv)
+- VTV (720p) — saluran terkunci, sumber bukan domain resmi (flv.intechmedia.net)
+- AXN Asia Indonesia (720p) — saluran terkunci, sumber bukan domain resmi (103.165.207.108:8000)
+- Nickelodeon Asia Indonesia (720p) — saluran terkunci, sumber bukan domain resmi (103.165.207.108:8000)
+- I Am Channel (576p) — pay-tv/bukan FTA
+- Moji (480p) — saluran terkunci, sumber bukan domain resmi (op-flashcon-digdayahd-1.dens.tv)
+- Kids TV — pay-tv/bukan FTA
+- SCTV — saluran terkunci, sumber bukan domain resmi (202.150.172.59)
+- U Channel — pay-tv/bukan FTA
+- Dens Food Channel [Not 24/7] — pay-tv/bukan FTA
+- Dens Knowledge [Geo-blocked] — pay-tv/bukan FTA
+- Dens Life & Style [Geo-blocked] — pay-tv/bukan FTA
+- Dens Play [Geo-blocked] — pay-tv/bukan FTA
+- Dens ShowBiz [Geo-blocked] — pay-tv/bukan FTA
+- Jak TV [Geo-blocked] — saluran terkunci, sumber bukan domain resmi (op-group1-swiftservesd-1.dens.tv)
+- Kompas TV [Geo-blocked] — saluran terkunci, sumber bukan domain resmi (op-group1-swiftservehd-1.dens.tv)
+- My Cinema [Geo-blocked] — pay-tv/bukan FTA
+- My Family [Geo-blocked] — pay-tv/bukan FTA
+- tvOne [Geo-blocked] — saluran terkunci, sumber bukan domain resmi (op-group1-swiftservehd-1.dens.tv)
+
+## Mati saat validasi
+
+- TV Mu — HTTPError
+- Al-Bahjah TV (1080p) — HTTP 200 bukan manifest HLS
+- Astha TV (1080p) — RemoteDisconnected
+- BeritaSatu (1080p) — RemoteDisconnected
+- Garuda TV (1080p) — RemoteDisconnected
+- RRI Net (1080p) — HTTPError
+- Al-Iman TV (720p) — HTTP 202 bukan manifest HLS
+- Atambua TV (720p) — HTTPError
+- Jogja Istimewa TV (720p) — TimeoutError
+- JTV (720p) — HTTPError
+- KTV (720p) — HTTPError
+- Matrix TV Yogyakarta (720p) — RemoteDisconnected
+- Naajiya TV (720p) — HTTPError
+- Nabawi TV (720p) — HTTP 200 bukan manifest HLS
+- Semarang TV (720p) — RemoteDisconnected
+- Suara Surabaya Visual Radio (720p) — HTTPError
+- TVKU (720p) — HTTPError
+- Davika TV (480p) — HTTPError
+- Radar Lampung TV (480p) — RemoteDisconnected
+- Tegar TV Lampung (480p) — HTTPError
+- Rinjani TV — RemoteDisconnected
+- AFBTV Kupang (1080p) [Not 24/7] — RemoteDisconnected
+- AKTV (1080p) [Not 24/7] — RemoteDisconnected
+- RBTV Jogja (1080p) [Not 24/7] — HTTPError
+- Dhamma TV (720p) [Not 24/7] — RemoteDisconnected
+- Fajar TV (720p) [Not 24/7] — HTTPError
+- Huma Betang TV (720p) [Not 24/7] — HTTPError
+- Jogja TV (720p) [Not 24/7] — HTTPError
+- Online TV Nusantara (720p) [Not 24/7] — HTTPError
+- Padang TV (720p) [Not 24/7] — HTTPError
+- Sampit TV (720p) [Not 24/7] — HTTPError
+- Selaparang TV (720p) [Not 24/7] — HTTPError
+- Sriwijaya TV (720p) [Not 24/7] — HTTPError
+- STV (720p) [Not 24/7] — HTTPError
+- Sultra TV (720p) [Not 24/7] — HTTPError
+- TV Mu (720p) [Not 24/7] — HTTPError
+- TVR Parlemen (720p) [Not 24/7] — RemoteDisconnected
+- FTV (720p) [Not 24/7] — RemoteDisconnected
+- Batam TV (480p) [Not 24/7] — HTTPError
+- JTV Madura (480p) [Not 24/7] — HTTPError
+- MGSTV (360p) [Not 24/7] — HTTPError
+- Simpang5 TV (360p) [Not 24/7] — HTTPError
+- Celebes TV [Not 24/7] — URLError
+- MGI TV (720p) [Geo-blocked] — RemoteDisconnected
+- TVRI (480p) [Geo-blocked] — RemoteDisconnected
+- Channel Jowo [Geo-blocked] — RemoteDisconnected
